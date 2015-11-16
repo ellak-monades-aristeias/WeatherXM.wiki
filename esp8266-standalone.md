@@ -12,8 +12,8 @@ GPIO-0 ground for flash, pull-up for normal. (Using CH_PD to reset)
 Arduino settings: generic, DIO, 40,serial.80,2M,115200
 Then again I had to soldered reset pins to enable deep-sleep reset and these are the results I got:
 * #1 @ 2.4V deep sleep 0.017mA, operation ~110mA 
-* #2 @ 3.3V (with stepdown reg from bat) deep sleep 0.8mA, operation ~110mA 
-* #3 @ 4V (battaries) deep sleep 1.3mA, operation ~110mA 
+* #2 @ 3.3V (with circuit) deep sleep 0.8mA, operation ~110mA 
+* #3 @ 4V (with circuit) deep sleep 1.3mA, operation ~110mA 
 
 ![](https://raw.githubusercontent.com/ellak-monades-aristeias/WeatherXM/master/D1-Evaluation/DSC_0020.JPG)
 
