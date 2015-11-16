@@ -18,8 +18,6 @@ Environmental sensors:
 * USB access for firmware upgrade and battery charge
 * 3D printed case and/or plastic common box modifications
 * DIY friendly (e.g. Arduino compatible with common modules)
-**open source, open hardware, instructions**
-
 
 Nice to have:
 
