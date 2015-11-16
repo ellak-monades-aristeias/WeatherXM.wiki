@@ -1,4 +1,5 @@
 Welcome to the WxM Weather Station wiki!
+
 This project aims to create a compact, robust, maintenance-free, with no moving parts, weather station, which can sense wind and rain.
 
 ![](https://raw.githubusercontent.com/ellak-monades-aristeias/WeatherXM/master/wxm-diagram1.png)
@@ -21,8 +22,8 @@ Environmental sensors:
 
 
 Nice to have:
-Over the Air firmware updates
-Other connectivity options 
+
+Over the Air firmware updates and other connectivity options 
 * 3G with M2M Sim
 * Bluetooth
 * Other long range RF with in-house receiver internet gateway (e.g. mysensors.org)
