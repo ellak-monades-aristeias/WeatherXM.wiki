@@ -1,10 +1,12 @@
-Using these instructions/concepts:
-http://www.mysensors.org/build/connect_radio
-http://www.mysensors.org/build/battery
-http://www.mysensors.org/build/esp8266_gatewayfritzing
-http://www.robotroom.com/Solar-Recharging-3.html
+The weather station is build on top of the [mysensors.org](http://mysensors.org) framework (Arduino - Wireless mesh network for IoT).
 
-I've managed to create a first working version of the external uni, and the internal (in house gateway)
+Inspired by these concepts:
+- [radio connection](http://www.mysensors.org/build/connect_radio)
+- [battery considerations](http://www.mysensors.org/build/battery)
+- [solar charging](http://www.robotroom.com/Solar-Recharging-3.html)
+- [ESP8266 as gateway](http://www.mysensors.org/build/esp8266_gatewayfritzing)
+
+This is a first working version of the external uni, and the internal (in house gateway)
 ![](https://raw.githubusercontent.com/ellak-monades-aristeias/WeatherXM/master/D2-WeatherStation/DSC_0124b.jpg)
 
 (detailed schematic will follow)
@@ -31,7 +33,10 @@ In-house gateway, INT unit:
 * 4k7 resistor
 * Nordic nrf24l01 (wireless 2.4mhz)
 
-**Total cost ~20€ for electronics** (without batteries & enclosure)
+**Total cost for electronics ~20€ if purchased online from china** (without batteries & enclosure)
 
-Working code here:
+Working Arduino code here:
 https://github.com/ellak-monades-aristeias/WeatherXM/tree/master/D2-WeatherStation
+
+Ongoing discussing in mysensors.org forum regarding code improvements:
+http://forum.mysensors.org/topic/1973/esp8266-as-wifi-gateway-controller-node
